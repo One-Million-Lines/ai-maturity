@@ -70,7 +70,7 @@ src/
 ### Install
 
 ```bash
-npm install
+npm ci --include=dev
 ```
 
 ### Run locally
